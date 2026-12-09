@@ -8,7 +8,7 @@ on:
 
 jobs:
   macos:
-    runs-on: macos-15-intel    # AU + VST3 + .pkg installer (universal: Intel x86_64 + Apple Silicon); auval runs on Intel
+    runs-on: macos-15    # universal binary (x86_64 + arm64, impostato in CMakeLists)
     defaults:
       run:
         working-directory: .
